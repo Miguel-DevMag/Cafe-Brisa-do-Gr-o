@@ -1,0 +1,176 @@
+[
+    {
+        "imagem": "https://i.ibb.co/XkGk0YY/menu-1.png",
+        "nome": "Café Macchiato",
+        "preco": "R$8,99",
+        "precoAntigo": "R$13,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/4PvZRWh/menu-2.png",
+        "nome": "Café Ristretto",
+        "preco": "R$12,99",
+        "precoAntigo": "R$15,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/T1KGT8s/menu-3.png",
+        "nome": "Café Expresso",
+        "preco": "R$6,99",
+        "precoAntigo": "R$12,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/bP461r8/menu-4.png",
+        "nome": "Cappuccino",
+        "preco": "R$10,99",
+        "precoAntigo": "R$16,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/6NxVCdw/menu-5.png",
+        "nome": "Café Latte",
+        "preco": "R$7,99",
+        "precoAntigo": "R$11,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/tb0H4tV/menu-6.png",
+        "nome": "Café Coado",
+        "preco": "R$14,99",
+        "precoAntigo": "R$19,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+
+    {
+        "imagem": "https://i.ibb.co/XkGk0YY/menu-1.png",
+        "nome": "Mocha Cremoso",
+        "preco": "R$11,99",
+        "precoAntigo": "R$16,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/4PvZRWh/menu-2.png",
+        "nome": "Café Americano",
+        "preco": "R$5,99",
+        "precoAntigo": "R$8,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/T1KGT8s/menu-3.png",
+        "nome": "Café Gelado",
+        "preco": "R$9,49",
+        "precoAntigo": "R$13,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/bP461r8/menu-4.png",
+        "nome": "Café Duplo",
+        "preco": "R$8,49",
+        "precoAntigo": "R$12,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+
+    {
+        "imagem": "https://i.ibb.co/6NxVCdw/menu-5.png",
+        "nome": "Affogato",
+        "preco": "R$15,99",
+        "precoAntigo": "R$22,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/tb0H4tV/menu-6.png",
+        "nome": "Café com Canela",
+        "preco": "R$7,49",
+        "precoAntigo": "R$10,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+
+    {
+        "imagem": "https://i.ibb.co/XkGk0YY/menu-1.png",
+        "nome": "Café Irlandês",
+        "preco": "R$18,99",
+        "precoAntigo": "R$26,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/4PvZRWh/menu-2.png",
+        "nome": "Café Árabe",
+        "preco": "R$16,99",
+        "precoAntigo": "R$23,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/T1KGT8s/menu-3.png",
+        "nome": "Espresso Cremoso",
+        "preco": "R$7,99",
+        "precoAntigo": "R$11,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/bP461r8/menu-4.png",
+        "nome": "Café com Leite",
+        "preco": "R$6,49",
+        "precoAntigo": "R$9,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+
+    {
+        "imagem": "https://i.ibb.co/6NxVCdw/menu-5.png",
+        "nome": "Café Baunilha",
+        "preco": "R$12,49",
+        "precoAntigo": "R$17,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/tb0H4tV/menu-6.png",
+        "nome": "Café Chocolate",
+        "preco": "R$13,49",
+        "precoAntigo": "R$18,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+
+    {
+        "imagem": "https://i.ibb.co/XkGk0YY/menu-1.png",
+        "nome": "Café Caramelo",
+        "preco": "R$12,99",
+        "precoAntigo": "R$17,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/4PvZRWh/menu-2.png",
+        "nome": "Café Colombiano",
+        "preco": "R$16,49",
+        "precoAntigo": "R$22,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/T1KGT8s/menu-3.png",
+        "nome": "Café Italiano",
+        "preco": "R$18,49",
+        "precoAntigo": "R$25,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+
+    {
+        "imagem": "https://i.ibb.co/bP461r8/menu-4.png",
+        "nome": "Café Bourbon",
+        "preco": "R$17,49",
+        "precoAntigo": "R$24,49",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/6NxVCdw/menu-5.png",
+        "nome": "Café Orgânico",
+        "preco": "R$19,99",
+        "precoAntigo": "R$27,99",
+        "Adicionar": "Adicione ao Carrinho"
+    },
+    {
+        "imagem": "https://i.ibb.co/tb0H4tV/menu-6.png",
+        "nome": "Café Especial Reserva",
+        "preco": "R$22,99",
+        "precoAntigo": "R$31,99",
+        "Adicionar": "Adicione ao Carrinho"
+    }
+]

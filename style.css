@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+:root {
+    --bg: #000000;
+    --border: 2px solid rgba(255, 255, 255, 0.356);
+    --bg-button: rgb(105, 95, 83);
+    --bg-color: #535353;
+    --bg-back: #d3ad7f;
+  }
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+  
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+    color: white;
+    transition: 0.2s linear;
+}
+
+body {
+    background-color: var(--bg);
+}
+
+section {
+    padding: 3rem 2rem;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    background-color: var(--bg);
+    border-bottom: var(--border);
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+.logo img {
+    height: 50px; 
+    width: 50px; 
+    border-radius: 50px;
+    object-fit: cover; 
+}
+.nav {
+    display: flex;
+    gap: 10px;
+}
+
+.pesquisa {
+      border-radius: 15px;
+      background-color: var(--bg-color);
+      font-size: 1rem;
+      padding: 10px;
+      margin-right: 10px;
+}
+.pesquisa::placeholder {
+    color: #fff ;
+}
+
+.buscar {
+    border-radius: 10px;
+    padding: 10px;
+    background-color: var(--bg-back) ;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.buscar:hover {
+    background-color: rgb(104, 78, 30) ;
+}
+
+.nav a {
+    margin: auto 0;
+    padding: 1rem;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+    color: bisque;
+}
+
+.home-container {
+    background: url("https://i.ibb.co/KX8pvpC/home-img.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.home-container section {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.btn {
+    background: var(--bg-back);
+    color: #fff;
+    padding: 0.5em 2rem;
+    font-size: 1.3rem;
+    margin-top: 1rem;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+.btn:hover {
+    background-color: rgb(104, 78, 30) ;
+}
+.contet  h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.contet p {
+    font-size: 1rem;
+    font-weight: 100;
+    line-height: 1.3;
+    width: 500px;
+}
+.titli {
+    font-size: 2rem;
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+.titli span {
+    color: var(--bg-back);
+}
+.sobre span {
+    color: var(--bg-back);
+}
+
+.sobre .flex-sobre{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+   
+}
+
+.sobre-text h2 {
+    margin-bottom: 10px;
+}
+.sobre-text p {
+    margin-bottom: 10px;
+}
+
+.sobre-text button {
+    padding: 10px 20px;
+    background-color: var(--bg-back);
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sobre-text button:hover {
+    background-color: rgb(104, 78, 30) ;
+}
+.menu .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem,1fr));
+    gap: 1.5rem;
+    cursor: pointer;
+}
+
+.menu .box-container .box {
+    text-align: center;
+    border: var(--border);
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+
+
+.menu .box-container .box .preco {
+    font-weight: lighter;
+    font-size: 1rem;
+}
+
+.menu .box-container .box .preco span {
+    text-decoration: line-through;
+    font-weight: lighter;
+    font-size: 0.9rem;
+    color: #b4b4b4;
+}
+
+.menu .box-container .box:hover {
+    background-color: #fff;
+}
+.menu .box-container .box:hover>* {
+    color: var(--bg);
+}
+
+.ender {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.footer {
+    border-top: var(--border);
+    text-align: center;
+    padding: 10px 0px;
+}
+
+@media (max-width: 768px) {
+
+    .header section {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    .header-right {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .pesquisa {
+        width: 80%;
+        margin-right: 0;
+    }
+
+    .home-container section {
+        padding-top: 6rem;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .contet h1 {
+        font-size: 2.3rem;
+    }
+
+    .contet p {
+        width: 100%;
+        font-size: 1rem;
+    }
+    .sobre .flex-sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-imagem img {
+        width: 100%;
+        max-width: 400px;
+        border-radius: 10px;
+    }
+    .menu .box-container {
+        grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+        gap: 1rem;
+    }
+    iframe {
+        width: 100% !important;
+        height: 350px !important;
+    }
+}
+@media (max-width: 480px) {
+
+    .header section {
+        padding: 1rem;
+    }
+
+    .logo img {
+        height: 45px;
+        width: 45px;
+    }
+
+    .nav a {
+        padding: 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .contet h1 {
+        font-size: 1.9rem;
+    }
+
+    .btn {
+        padding: 0.4em 1.5rem;
+        font-size: 1.1rem;
+    }
+
+    .sobre-text h2 {
+        font-size: 1.4rem;
+    }
+
+    .sobre-text p {
+        font-size: 0.9rem;
+    }
+    .menu .box-container .box {
+        padding: 1rem;
+    }
+    .footer p {
+        font-size: 0.8rem;
+    }
+}
